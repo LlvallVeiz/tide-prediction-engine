@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tide-prediction-engine"
+version = "1.0.0"
+description = "Harmonic tide synthesis, least-squares constituent fitting, prediction, extremes and reporting (pure Python stdlib)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["tides", "harmonic-analysis", "least-squares", "oceanography", "prediction"]
+dependencies = []
+
+[project.scripts]
+tide-prediction-engine = "tide_prediction_engine.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
